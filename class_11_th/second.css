@@ -1,0 +1,56 @@
+h1{
+    border-width: 10px;
+    border-color: blueviolet;
+    border-style:solid ;
+    width: fit-content;
+    text-align: center;
+    font-size: 50px;    
+}
+p{
+    text-align: justify;
+    border-width: 10px;
+    border-color: rgba(255, 0, 0, 0.288);
+    border-style:groove;
+    width: fit-content;
+    width: 50%;
+}
+
+#two{
+    border-bottom: 20px red dotted;
+    border-left: 20px rgb(255, 0, 217) dotted;
+    border-right: 20px rgb(34, 0, 255) dotted;
+    border-top: 20px rgb(0, 255, 72) dotted;
+    width:25%;
+    height: 25%;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+#one{
+        border-bottom: 20px red solid;
+        border-left: 20px rgb(255, 0, 217) solid;
+        border-right: 20px rgb(34, 0, 255) solid;
+        border-top: 20px rgb(0, 255, 72) solid;
+        width: 25%;
+        height: 25%;
+        border-radius: 50%;
+        padding: 20px;
+    }
+    
+    /* 
+    .img{
+        align-items: center;
+        display: contents;
+        justify-content: space-between  ;
+        border-bottom: 20px red solid;
+        border-left: 20px rgb(255, 0, 217) solid;
+        border-right: 20px rgb(34, 0, 255) solid;
+        border-top: 20px rgb(0, 255, 72) solid;
+        width: 25%;
+        height: 25  %;
+        border-radius: 50%;
+    }
+    .img img{
+        width: 48%;
+    }
+    */ 

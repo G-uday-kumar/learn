@@ -1,0 +1,17 @@
+#container{
+    background: #71830b67;
+    .fruits{
+        color: blueviolet;
+        font-size: 20px;
+        list-style:squares;
+    }
+    .veg{
+        color: aqua;
+        font-weight: bold;
+        font-size: 25px;
+    }
+    #grp{
+            font-size: 50px;
+        }
+    
+}

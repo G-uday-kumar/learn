@@ -1,0 +1,39 @@
+h1{
+   text-align: center; 
+   text-decoration: underline;
+   color: blue;
+   font-size: 100px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   /* font font-weight: normal ; */
+/*  */
+}
+h3{
+   text-align:left; 
+   text-decoration:underline;
+   color: rgb(218, 110, 230);
+   font-size: 30px;
+
+}
+h2{
+   text-align: left; 
+   text-decoration:underline;
+   color: rgb(220, 117, 61);
+   font-size: 40px;
+
+}
+li{
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+p{
+    font-weight: bold;
+    font-size: 35px;
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+    color: chocolate;
+}
+img{
+    height: 200%;
+    width: 100%;
+    align-items: center;
+}

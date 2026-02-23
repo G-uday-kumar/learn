@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    border: 2px solid rgba(141, 141, 141, 0.573);
+    padding: 10px;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.navbar a{
+    color: black;
+    text-decoration: none;
+}
+
+.centre{
+    font-size: 25px;
+    display: flex;
+    gap: 20px;
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    text-transform: capitalize;
+}
+
+.icons{
+    display: flex;
+    gap: 10px;
+    font-size: 35px;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.hed{
+    color: rgb(3, 3, 58);
+    font-size: 30px;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+.subnavbar{
+    font-size: 20px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-transform: capitalize;
+}
+
+.subnavbar a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cards{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.cards div{
+    width: 32%;
+    padding: 20px;
+    /* border: 5px solid blue; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cards h1{
+    color: blueviolet;
+}
+
+.cards p{
+    text-align: justify;
+    font-size: 15px;
+    font-family: Calibri, sans-serif;
+}
+
+.footer .foot{
+    background-color: rgb(13,13,92);
+    border: 1px solid #fcfafa;
+    padding: 20px;
+}
+
+.footer .foot a{
+    background-color: rgb(13,13,92);
+    display: block;
+    text-align: center;
+    font-size: 60px;
+    color: white;
+    align-items: center;
+}
+
+.footer .foot h1{
+    background-color: rgb(13, 13, 92);
+    color: white;
+    align-items: center;
+    font-size: 50px;
+    text-align: center;
+    text-transform:
+}
+.follow{
+    display: flex;
+    font-size: 20px;
+    background-color: rgb(13, 13, 92);
+    align-items: center;
+    color: white;
+    h2{
+        margin-left: 45%;
+        font-size: 20px;
+    }
+    a{
+        color: white;
+    }
+}
